@@ -49,12 +49,6 @@ class i2c(object):
         self._data_mode = 0x40
 
         try:
-            self._addr = int(str(address), 0)
-        except ValueError:
-            raise luma.core.error.DeviceAddressError(
-                'I2C device address invalid: {}'.format(address))
-
-        try:
             self._bus = bus or smbus2.SMBus(port)
         except (IOError, OSError) as e:
             if e.errno == errno.ENOENT:
