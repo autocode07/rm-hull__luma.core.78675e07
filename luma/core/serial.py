@@ -213,6 +213,7 @@ class noop(object):
         return self.__noop
 
     def __setattr__(self, attr, val):
+        """TODO: Implement this function"""
         pass
 
     def __noop(*args, **kwargs):
