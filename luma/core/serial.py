@@ -106,12 +106,6 @@ class i2c(object):
             write(self._addr, self._data_mode, list(data[i:i + 32]))
             i += 32
 
-    def cleanup(self):
-        """
-        Clean up I²C resources
-        """
-        self._bus.close()
-
 
 @lib.spidev
 @lib.rpi_gpio
